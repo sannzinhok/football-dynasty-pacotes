@@ -1,0 +1,30 @@
+{
+ "id": "pacote-brasil",
+ "name": "Pacote Brasil",
+ "version": 8,
+ "formatVersion": 1,
+ "dataDate": "2026-11-30",
+ "season": 2026,
+ "builtAt": "2026-11-30T21:15:57.428Z",
+ "example": false,
+ "clubs": 156,
+ "players": 3796,
+ "bytes": 1515813,
+ "parts": [
+  {
+   "file": "pacote-brasil-v8-p1.json",
+   "bytes": 893449,
+   "sha256": "624f4e2b1f17b341b4cf4b8797417e16d6cbf8a4729f0e750aed20d42e53b8a7"
+  },
+  {
+   "file": "pacote-brasil-v8-p2.json",
+   "bytes": 622364,
+   "sha256": "8418336c5a8479bf1c972d8e5758e7835a94d8fc6c080bf3577f6be8d7f861f3"
+  }
+ ],
+ "single": {
+  "file": "pacote-brasil.json",
+  "bytes": 1515621,
+  "sha256": "e7f5cc9ab3d3581e1a392094853d06b4bd915fc584512efe0a479e66f8a9ee72"
+ }
+}
