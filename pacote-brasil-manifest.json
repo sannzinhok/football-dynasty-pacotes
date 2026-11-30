@@ -1,30 +1,246 @@
 {
  "id": "pacote-brasil",
- "name": "Pacote Brasil",
- "version": 8,
- "formatVersion": 1,
+ "name": "Pacote Ligas Reais",
+ "version": 12,
+ "formatVersion": 2,
  "dataDate": "2026-11-30",
  "season": 2026,
- "builtAt": "2026-11-30T21:15:57.428Z",
+ "builtAt": "2026-11-30T22:21:56.954Z",
  "example": false,
- "clubs": 156,
- "players": 3796,
- "bytes": 1515813,
+ "clubs": 704,
+ "players": 19135,
+ "bytes": 1545330,
  "parts": [
   {
-   "file": "pacote-brasil-v8-p1.json",
-   "bytes": 893449,
-   "sha256": "624f4e2b1f17b341b4cf4b8797417e16d6cbf8a4729f0e750aed20d42e53b8a7"
+   "file": "pacote-brasil-v12-p1.json",
+   "bytes": 895140,
+   "sha256": "4a9c0d2b4334d9c34fc127ab7d0884f65f32bec361761706b17c058e06731386"
   },
   {
-   "file": "pacote-brasil-v8-p2.json",
-   "bytes": 622364,
-   "sha256": "8418336c5a8479bf1c972d8e5758e7835a94d8fc6c080bf3577f6be8d7f861f3"
+   "file": "pacote-brasil-v12-p2.json",
+   "bytes": 650190,
+   "sha256": "48767adea10cc58d88211b558334725fb7e5e563406ec14553e70d6fd1ec34e2"
   }
  ],
+ "world": {
+  "formatVersion": 2,
+  "clubs": 704,
+  "players": 19135,
+  "bytes": 7646712,
+  "parts": [
+   {
+    "file": "pacote-mundo-v12-p1.json",
+    "bytes": 1498668,
+    "sha256": "4cca264401f9b20af7c63e4734b5628281e95df3d85072316f0cdaff7dd2f48b"
+   },
+   {
+    "file": "pacote-mundo-v12-p2.json",
+    "bytes": 1498529,
+    "sha256": "cdff29db7ea31ec378a91dc910a068585e199e8df557fdb6036b49798df59208"
+   },
+   {
+    "file": "pacote-mundo-v12-p3.json",
+    "bytes": 1494351,
+    "sha256": "2ac5ccb33761861e4f5c67d323254ff715076a4d1bbecc947122a538b00bf170"
+   },
+   {
+    "file": "pacote-mundo-v12-p4.json",
+    "bytes": 1499942,
+    "sha256": "e5fec26d825e2d5b58715627a34f10c1cc6c8b7d0688b1b6bae2267b5c097a41"
+   },
+   {
+    "file": "pacote-mundo-v12-p5.json",
+    "bytes": 1498360,
+    "sha256": "7b8ec08f0b9f67586e637657c3f0202d0e0eb32f09c759b936e1d833b44bec1c"
+   },
+   {
+    "file": "pacote-mundo-v12-p6.json",
+    "bytes": 156862,
+    "sha256": "937861023ec4e9f64b95c64c76351b26b3efe02b1c8a686de6f390631a3dae8d"
+   }
+  ],
+  "countries": [
+   {
+    "code": "BR",
+    "name": "Brasil",
+    "dataDate": "2026-11-30",
+    "clubs": 156,
+    "divisions": [
+     "Série A",
+     "Série B",
+     "Série C",
+     "Série D"
+    ]
+   },
+   {
+    "code": "EN",
+    "name": "Inglaterra",
+    "dataDate": "2026-11-30",
+    "clubs": 92,
+    "divisions": [
+     "Premier League",
+     "Championship",
+     "League One",
+     "League Two"
+    ]
+   },
+   {
+    "code": "ES",
+    "name": "Espanha",
+    "dataDate": "2026-11-30",
+    "clubs": 42,
+    "divisions": [
+     "LaLiga",
+     "LaLiga 2"
+    ]
+   },
+   {
+    "code": "IT",
+    "name": "Itália",
+    "dataDate": "2026-11-30",
+    "clubs": 40,
+    "divisions": [
+     "Serie A",
+     "Serie B"
+    ]
+   },
+   {
+    "code": "DE",
+    "name": "Alemanha",
+    "dataDate": "2026-11-30",
+    "clubs": 36,
+    "divisions": [
+     "Bundesliga",
+     "2. Bundesliga"
+    ]
+   },
+   {
+    "code": "FR",
+    "name": "França",
+    "dataDate": "2026-11-30",
+    "clubs": 36,
+    "divisions": [
+     "Ligue 1",
+     "Ligue 2"
+    ]
+   },
+   {
+    "code": "PT",
+    "name": "Portugal",
+    "dataDate": "2026-11-30",
+    "clubs": 36,
+    "divisions": [
+     "Liga Portugal",
+     "Liga Portugal 2"
+    ]
+   },
+   {
+    "code": "NL",
+    "name": "Holanda",
+    "dataDate": "2026-11-30",
+    "clubs": 38,
+    "divisions": [
+     "Eredivisie",
+     "Eerste Divisie"
+    ]
+   },
+   {
+    "code": "AR",
+    "name": "Argentina",
+    "dataDate": "2026-11-30",
+    "clubs": 66,
+    "divisions": [
+     "Liga Profesional de Fútbol",
+     "Primera Nacional"
+    ]
+   },
+   {
+    "code": "MX",
+    "name": "México",
+    "dataDate": "2026-11-30",
+    "clubs": 34,
+    "divisions": [
+     "Liga MX",
+     "Liga de Expansión MX"
+    ]
+   },
+   {
+    "code": "UY",
+    "name": "Uruguai",
+    "dataDate": "2026-11-30",
+    "clubs": 16,
+    "divisions": [
+     "Liga AUF Uruguaya"
+    ]
+   },
+   {
+    "code": "PY",
+    "name": "Paraguai",
+    "dataDate": "2026-11-30",
+    "clubs": 12,
+    "divisions": [
+     "División Profesional"
+    ]
+   },
+   {
+    "code": "BO",
+    "name": "Bolívia",
+    "dataDate": "2026-11-30",
+    "clubs": 16,
+    "divisions": [
+     "División Profesional"
+    ]
+   },
+   {
+    "code": "VE",
+    "name": "Venezuela",
+    "dataDate": "2026-11-30",
+    "clubs": 14,
+    "divisions": [
+     "Liga FUTVE"
+    ]
+   },
+   {
+    "code": "CO",
+    "name": "Colômbia",
+    "dataDate": "2026-11-30",
+    "clubs": 20,
+    "divisions": [
+     "Liga BetPlay DIMAYOR"
+    ]
+   },
+   {
+    "code": "CL",
+    "name": "Chile",
+    "dataDate": "2026-11-30",
+    "clubs": 16,
+    "divisions": [
+     "Liga de Primera"
+    ]
+   },
+   {
+    "code": "EC",
+    "name": "Equador",
+    "dataDate": "2026-11-30",
+    "clubs": 16,
+    "divisions": [
+     "LigaPro Serie A"
+    ]
+   },
+   {
+    "code": "PE",
+    "name": "Peru",
+    "dataDate": "2026-11-30",
+    "clubs": 18,
+    "divisions": [
+     "Liga 1"
+    ]
+   }
+  ]
+ },
  "single": {
   "file": "pacote-brasil.json",
-  "bytes": 1515621,
-  "sha256": "e7f5cc9ab3d3581e1a392094853d06b4bd915fc584512efe0a479e66f8a9ee72"
+  "bytes": 7646130,
+  "sha256": "dd3fbbaf16d1b0612add6fe1dab327617134281259fbe4c90ce264b548fa5242"
  }
 }
