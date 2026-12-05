@@ -1,69 +1,69 @@
 {
  "id": "pacote-brasil",
  "name": "Pacote Ligas Reais",
- "version": 12,
+ "version": 13,
  "formatVersion": 2,
- "dataDate": "2026-11-30",
- "season": 2026,
- "builtAt": "2026-11-30T22:21:56.954Z",
+ "dataDate": "2026-12-05",
+ "season": 2027,
+ "builtAt": "2026-12-05T16:40:20.669Z",
  "example": false,
  "clubs": 704,
  "players": 19135,
- "bytes": 1545330,
+ "bytes": 1545367,
  "parts": [
   {
-   "file": "pacote-brasil-v12-p1.json",
-   "bytes": 895140,
-   "sha256": "4a9c0d2b4334d9c34fc127ab7d0884f65f32bec361761706b17c058e06731386"
+   "file": "pacote-brasil-v13-p1.json",
+   "bytes": 898244,
+   "sha256": "a99768bb579afeee3e1efd81c448c8cb2038e42a5f7b72b6306fbee552f09ffd"
   },
   {
-   "file": "pacote-brasil-v12-p2.json",
-   "bytes": 650190,
-   "sha256": "48767adea10cc58d88211b558334725fb7e5e563406ec14553e70d6fd1ec34e2"
+   "file": "pacote-brasil-v13-p2.json",
+   "bytes": 647123,
+   "sha256": "92ae1ec60780b62cc9b3935f1e925a04fd054700d1d1fb279cb6ab125659d398"
   }
  ],
  "world": {
   "formatVersion": 2,
   "clubs": 704,
   "players": 19135,
-  "bytes": 7646712,
+  "bytes": 7646749,
   "parts": [
    {
-    "file": "pacote-mundo-v12-p1.json",
-    "bytes": 1498668,
-    "sha256": "4cca264401f9b20af7c63e4734b5628281e95df3d85072316f0cdaff7dd2f48b"
+    "file": "pacote-mundo-v13-p1.json",
+    "bytes": 1498992,
+    "sha256": "651f3a9a2f8e5f5fff5d9f053d2ebd6a6e6a8d240f6cba26596dcc5d28da1087"
    },
    {
-    "file": "pacote-mundo-v12-p2.json",
-    "bytes": 1498529,
-    "sha256": "cdff29db7ea31ec378a91dc910a068585e199e8df557fdb6036b49798df59208"
+    "file": "pacote-mundo-v13-p2.json",
+    "bytes": 1498242,
+    "sha256": "71d9fa7bcd3253f68e5d4e36806d77bf9ea8686a52dc4c4f936693a724bb439c"
    },
    {
-    "file": "pacote-mundo-v12-p3.json",
+    "file": "pacote-mundo-v13-p3.json",
     "bytes": 1494351,
-    "sha256": "2ac5ccb33761861e4f5c67d323254ff715076a4d1bbecc947122a538b00bf170"
+    "sha256": "797724ddef6fdc68211aaf1646460033777893ce50d1f80cb09dea98beaa2e45"
    },
    {
-    "file": "pacote-mundo-v12-p4.json",
+    "file": "pacote-mundo-v13-p4.json",
     "bytes": 1499942,
-    "sha256": "e5fec26d825e2d5b58715627a34f10c1cc6c8b7d0688b1b6bae2267b5c097a41"
+    "sha256": "73a6c0975ecff05e44aef0992726130e2a85a5d0e125e70be1d6fcae9da80316"
    },
    {
-    "file": "pacote-mundo-v12-p5.json",
+    "file": "pacote-mundo-v13-p5.json",
     "bytes": 1498360,
-    "sha256": "7b8ec08f0b9f67586e637657c3f0202d0e0eb32f09c759b936e1d833b44bec1c"
+    "sha256": "e4b03c1f5f2fa38e6117243ef8bc82c4a894102570d5df99a862e415d5dbd607"
    },
    {
-    "file": "pacote-mundo-v12-p6.json",
+    "file": "pacote-mundo-v13-p6.json",
     "bytes": 156862,
-    "sha256": "937861023ec4e9f64b95c64c76351b26b3efe02b1c8a686de6f390631a3dae8d"
+    "sha256": "32cf14b803462c46e3c68eb24ac8d1366260c11903089db4e2d932f0779af056"
    }
   ],
   "countries": [
    {
     "code": "BR",
     "name": "Brasil",
-    "dataDate": "2026-11-30",
+    "dataDate": "2026-12-05",
     "clubs": 156,
     "divisions": [
      "Série A",
@@ -240,7 +240,7 @@
  },
  "single": {
   "file": "pacote-brasil.json",
-  "bytes": 7646130,
-  "sha256": "dd3fbbaf16d1b0612add6fe1dab327617134281259fbe4c90ce264b548fa5242"
+  "bytes": 7646167,
+  "sha256": "661644ab36087cac4ad2db53d8a978aa85d96e540cc8b56b756a97bb5957f38d"
  }
 }
