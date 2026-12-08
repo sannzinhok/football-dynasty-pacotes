@@ -1,64 +1,75 @@
 {
  "id": "pacote-brasil",
  "name": "Pacote Ligas Reais",
- "version": 13,
+ "version": 14,
  "formatVersion": 2,
  "dataDate": "2026-12-05",
  "season": 2027,
- "builtAt": "2026-12-05T16:40:20.669Z",
+ "builtAt": "2026-12-08T18:41:48.733Z",
  "example": false,
  "clubs": 704,
  "players": 19135,
  "bytes": 1545367,
  "parts": [
   {
-   "file": "pacote-brasil-v13-p1.json",
+   "file": "pacote-brasil-v14-p1.json",
    "bytes": 898244,
-   "sha256": "a99768bb579afeee3e1efd81c448c8cb2038e42a5f7b72b6306fbee552f09ffd"
+   "sha256": "1b4a6e6f9893b4afd84bd624a14b92873e9bde29f995dd6192b44e105a33d54b"
   },
   {
-   "file": "pacote-brasil-v13-p2.json",
+   "file": "pacote-brasil-v14-p2.json",
    "bytes": 647123,
-   "sha256": "92ae1ec60780b62cc9b3935f1e925a04fd054700d1d1fb279cb6ab125659d398"
+   "sha256": "99e31a60c729c78b0a99224482b694d2eafe69aae44532959e61a9b550792347"
   }
  ],
  "world": {
   "formatVersion": 2,
   "clubs": 704,
   "players": 19135,
-  "bytes": 7646749,
+  "bytes": 9941015,
   "parts": [
    {
-    "file": "pacote-mundo-v13-p1.json",
+    "file": "pacote-mundo-v14-p1.json",
     "bytes": 1498992,
-    "sha256": "651f3a9a2f8e5f5fff5d9f053d2ebd6a6e6a8d240f6cba26596dcc5d28da1087"
+    "sha256": "15271ab67c3ca9ad0133b130d667277298164b3065022b127fa12fd3f16fdd23"
    },
    {
-    "file": "pacote-mundo-v13-p2.json",
+    "file": "pacote-mundo-v14-p2.json",
     "bytes": 1498242,
-    "sha256": "71d9fa7bcd3253f68e5d4e36806d77bf9ea8686a52dc4c4f936693a724bb439c"
+    "sha256": "841b3a336cba947103d6790c9796e19bb130720e8ce7790c7bd9696d9ea92af0"
    },
    {
-    "file": "pacote-mundo-v13-p3.json",
+    "file": "pacote-mundo-v14-p3.json",
     "bytes": 1494351,
-    "sha256": "797724ddef6fdc68211aaf1646460033777893ce50d1f80cb09dea98beaa2e45"
+    "sha256": "3e2bafce5aaef36fc33dca52de7794dc96f498747ee9b77c6ce60ada4fba4dc8"
    },
    {
-    "file": "pacote-mundo-v13-p4.json",
+    "file": "pacote-mundo-v14-p4.json",
     "bytes": 1499942,
-    "sha256": "73a6c0975ecff05e44aef0992726130e2a85a5d0e125e70be1d6fcae9da80316"
+    "sha256": "42245a1d711a0e84f4f04cd2cebc5bb4b46af2e0d4f7f7372deccf62de421596"
    },
    {
-    "file": "pacote-mundo-v13-p5.json",
+    "file": "pacote-mundo-v14-p5.json",
     "bytes": 1498360,
-    "sha256": "e4b03c1f5f2fa38e6117243ef8bc82c4a894102570d5df99a862e415d5dbd607"
+    "sha256": "881175c059c7e8496b445c251f6a0137c58366c5f9863fb7c7e22056468f6882"
    },
    {
-    "file": "pacote-mundo-v13-p6.json",
+    "file": "pacote-mundo-v14-p6.json",
     "bytes": 156862,
-    "sha256": "32cf14b803462c46e3c68eb24ac8d1366260c11903089db4e2d932f0779af056"
+    "sha256": "14390895c8b256c43efb83060d68094931c4b4391970f7e8eb0301f662bf801c"
+   },
+   {
+    "file": "pacote-mundo-v14-p7.json",
+    "bytes": 1486953,
+    "sha256": "dd3e9ce0387eb2414da0b9f8052bec8d2c9caa74720ce747b1b3d3bba15f8eca"
+   },
+   {
+    "file": "pacote-mundo-v14-p8.json",
+    "bytes": 807313,
+    "sha256": "b303d6b8eec106cd4824df174fb173f2621e3291e6529c81cb4f59838103747a"
    }
   ],
+  "nationalTeams": 211,
   "countries": [
    {
     "code": "BR",
@@ -240,7 +251,7 @@
  },
  "single": {
   "file": "pacote-brasil.json",
-  "bytes": 7646167,
-  "sha256": "661644ab36087cac4ad2db53d8a978aa85d96e540cc8b56b756a97bb5957f38d"
+  "bytes": 9940219,
+  "sha256": "e75da73a9a70030f9002c457738f22c65f531b84b4a9c04d9ac735894b5e89ed"
  }
 }
